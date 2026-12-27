@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>하루페이스: 오늘, 내 페이스대로</title>
+<link rel="canonical" href="https://maiklab-official.github.io/harupace/">
+<link rel="alternate" hreflang="ko" href="https://maiklab-official.github.io/harupace/">
+<link rel="alternate" hreflang="en" href="https://maiklab-official.github.io/harupace/en/">
+<link rel="alternate" hreflang="ja" href="https://maiklab-official.github.io/harupace/ja/">
+<link rel="alternate" hreflang="x-default" href="https://maiklab-official.github.io/harupace/en/">
 <meta name="description" content="지금 시각에 맞춰 내 페이스를 알려 주는 습관·목표 앱. 집중 타이머와 나만의 잠금화면까지.">
 <meta name="theme-color" content="#070e17">
 <meta name="apple-itunes-app" content="app-id=6841329473">
@@ -26,6 +31,8 @@ p{margin:0}a{color:var(--done)}
 :focus-visible{outline:3px solid var(--done);outline-offset:3px;border-radius:8px}
 .wrap{width:min(1080px,100% - 40px);margin:0 auto}
 .get{display:inline-flex;align-items:center;min-height:56px;padding:0 28px;border-radius:28px;font-weight:700;font-size:18px;text-decoration:none;background:#fff;color:var(--ink)}
+
+.lang{margin-left:auto;display:flex;font-weight:500;font-size:15px}.lang a{color:#d5deeb;text-decoration:none;padding:10px 8px;min-height:44px;display:flex;align-items:center}.lang a[aria-current]{color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:5px}.top .lang a:focus-visible{outline-color:#fab36b}@media (max-width:420px){.top{gap:8px;font-size:16px}.lang{font-size:14px}.lang a{padding:10px 5px}}@media (max-width:360px){.top{font-size:15px}.lang{font-size:13px}.lang a{padding:10px 3px}}
 
 /* 출발 전: 밤 언덕 */
 .hero{position:relative;color:#fff;background:linear-gradient(var(--night),var(--dusk) 62%,var(--dawn) 92%);overflow:hidden;padding-bottom:clamp(120px,16vw,210px)}
@@ -105,7 +112,7 @@ footer{margin-top:70px;font-size:14px;color:#a7b2c2;display:flex;flex-wrap:wrap;
 <header class="hero">
   <svg class="hills" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120Q300 0 620 80T1200 30V300H0Z" fill="#1b2f4e"/><path d="M0 210Q360 90 760 170T1200 150V300H0Z" fill="#101d31"/><path d="M0 285Q300 215 640 262T1200 245V300H0Z" fill="#eef2f8"/></svg>
   <div class="wrap">
-    <div class="top"><img src="icon.jpg" alt="" width="40" height="40">하루페이스</div>
+    <div class="top"><img src="icon.jpg" alt="" width="40" height="40">하루페이스<nav class="lang" aria-label="언어"><a href="./" lang="ko" hreflang="ko" aria-current="page">한국어</a><a href="en/" lang="en" hreflang="en">English</a><a href="ja/" lang="ja" hreflang="ja">日本語</a></nav></div>
     <div class="start">
       <div>
         <h1>오늘,<br>내 페이스대로.</h1>
