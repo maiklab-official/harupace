@@ -124,7 +124,7 @@ footer{margin-top:70px;font-size:14px;color:#a7b2c2;display:flex;flex-wrap:wrap;
       <section class="demo" aria-label="ペースカードを試す">
         <div class="now">13:42、この時刻までに3つ</div>
         <div class="state" id="state" aria-live="polite">少し遅れても大丈夫。ひとつチェックしてみましょう。</div>
-        <div class="track" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><span class="pace"></span><div class="runner" id="runner" style="left:20%"><img src="../push.webp" alt="" width="76" height="76"></div></div>
+        <div class="track" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><span class="pace"></span><div class="runner" id="runner" style="left:60%"><img src="../push.webp" alt="" width="76" height="76"></div></div>
         <div class="legend"><span id="count">5つ中1つ</span><span>黒い線が今の時刻です</span></div>
         <button class="habit" disabled aria-pressed="true"><span>6時に起きる</span><time>6:00</time></button>
         <button class="habit" disabled aria-pressed="false"><span>朝のランニング</span><time>7:00</time></button>
@@ -201,7 +201,7 @@ footer{margin-top:70px;font-size:14px;color:#a7b2c2;display:flex;flex-wrap:wrap;
   const draw = () => {
     const n = habits.filter((b) => b.getAttribute('aria-pressed') === 'true').length;
     cells.forEach((c, i) => c.classList.toggle('on', i < n));
-    runner.style.left = `clamp(30px, ${n * 20}%, calc(100% - 30px))`;
+    runner.style.left = n === 5 ? 'calc(100% - 30px)' : '60%'; // 앱처럼 지금 시각 자리에 서 있고, 다 하면 끝으로 간다
     pic.src = n === 5 ? '../cheer.webp' : n < 3 ? '../push.webp' : '../run.webp';
     $('state').textContent = states[n]; $('count').textContent = `5つ中${n}つ`;
   };
